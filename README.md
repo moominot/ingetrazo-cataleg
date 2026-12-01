@@ -1,5 +1,11 @@
 # Catàleg d'extensions d'IngeTrazo (moominot)
 
+**Aquí hi trobaràs les noves extensions i versions abans que es publiquin al
+gestor d'extensions d'IngeTrazo.** El catàleg oficial les ha de revisar, i això
+pot trigar uns dies. Aquí hi són sense aquesta revisió: són codi Python amb el
+mateix accés al teu ordinador que IngeTrazo, instal·la-les només si hi
+confies.
+
 | Extensió | Codi |
 |---|---|
 | Render Studio | https://github.com/moominot/ingetrazo-render-studio |
@@ -7,18 +13,57 @@
 | Components paramètrics des de .skp | https://github.com/moominot/ingetrazo-skp-dc-import |
 | Components dinàmics: opcions i fórmules | https://github.com/moominot/ingetrazo-skp-dc-import |
 
-## Afegir-lo al gestor (IngeTrazo 0.6.3 o posterior)
+## Instal·lació
 
-**Extensions ▸ Gestiona les extensions… ▸ Sources…**
+Quina de les dues maneres has de fer servir depèn de si l'extensió ja surt al
+catàleg oficial:
 
-- **Per URL** (*Add catalog URL*), si el repositori és públic:
-  `https://raw.githubusercontent.com/moominot/ingetrazo-cataleg/main/online/catalog.json`
-- **Carpeta local** (*Add local folder*): tria la carpeta d'aquest clon.
+| L'extensió… | Instal·lació |
+|---|---|
+| encara **no** és al catàleg oficial | [Amb el gestor](#a-amb-el-gestor), afegint aquest catàleg |
+| **ja hi és**, però aquí n'hi ha una versió més nova | [A mà](#b-a-mà), amb el ZIP |
 
-> **Limitació del gestor:** si un `id` ja surt al catàleg oficial, la fitxa
-> d'una font afegida s'ignora, encara que la versió sigui més nova. Les quatre
-> extensions són al catàleg oficial, de manera que, mentre aquest es pugui
-> carregar (en línia o des de la memòria cau), es veuen les versions oficials.
+El motiu és una limitació del gestor: si una extensió ja surt al catàleg
+oficial, ignora la d'un catàleg afegit, encara que sigui més nova. Les quatre
+extensions de la taula de dalt ja hi són, així que per tenir-ne una versió
+avançada cal instal·lar-la a mà.
+
+### A. Amb el gestor
+
+Cal IngeTrazo 0.6.3 o posterior. El catàleg només s'afegeix una vegada.
+
+1. Obre **Extensions ▸ Gestiona les extensions…**
+2. Prem **Sources…** i després **Add catalog URL**.
+3. Enganxa aquesta adreça i confirma:
+
+   ```
+   https://raw.githubusercontent.com/moominot/ingetrazo-cataleg/main/online/catalog.json
+   ```
+
+4. Instal·la l'extensió des de la llista i reinicia IngeTrazo.
+
+També pots clonar o descarregar aquest repositori i afegir-ne la carpeta amb
+**Add local folder**. En aquest cas, per veure les novetats has d'actualitzar
+la còpia.
+
+### B. A mà
+
+1. Descarrega el ZIP de l'extensió de la carpeta [`paquets/`](paquets/) (obre
+   el fitxer i prem *Download raw file*).
+2. Si ja tens l'extensió instal·lada, desinstal·la-la des del gestor.
+3. Tanca IngeTrazo.
+4. Obre la carpeta d'extensions (també s'hi arriba des d'IngeTrazo amb
+   **Obre la carpeta d'extensions**, abans de tancar-lo):
+   - Windows: `%APPDATA%\ingetrazo\plugins`
+   - Linux i macOS: `~/.local/share/ingetrazo/plugins`
+5. Descomprimeix-hi el ZIP. Ha de quedar, per exemple,
+   `plugins/render_studio/__init__.py`, sense cap carpeta intermèdia.
+6. Obre IngeTrazo.
+
+El gestor la mostrarà com a «Instal·lada a mà» i no l'actualitzarà sol. Per a
+una altra versió avançada, tanca IngeTrazo, esborra la carpeta de l'extensió i
+repeteix els passos. Per tornar a la versió oficial quan ja s'hagi publicat,
+fes servir el gestor per substituir la còpia instal·lada a mà.
 
 ## Estructura
 
