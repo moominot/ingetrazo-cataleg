@@ -1,0 +1,20 @@
+id = "cte_stairs"
+version = "0.3.1"
+author = "moominot"
+author_url = "https://github.com/moominot"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/moominot/ingetrazo-cte"
+download = "https://raw.githubusercontent.com/moominot/ingetrazo-cataleg/main/paquets/cte_stairs-0.3.1.zip"
+sha256 = "1c9170d0f92bd0e730f7f209800a489ba7321a62b42d98c28a3bd09bdcd96e24"
+ingetrazo = "0.6.3.2"
+tags = ["architecture", "bim"]
+
+[name]
+ca = "CTE Escales i rampes"
+es = "CTE Escaleras y rampas"
+en = "CTE Stairs and ramps"
+
+[summary]
+ca = "Aixeca una escala des del dibuix en planta (recta, en L, en U, helicoïdal, amb replans o esglaons compensats) i rampes sobre les mateixes plantes, amb les comprovacions del DB SUA 1."
+es = "Levanta una escalera desde su dibujo en planta (recta, en L, en U, helicoidal, con rellanos o peldaños compensados) y rampas sobre las mismas plantas, con las comprobaciones del DB SUA 1."
+en = "Raise a stair from its plan drawing (straight, L, U, helical, with landings or balanced winders) and ramps over the same plans, with the DB SUA 1 checks."

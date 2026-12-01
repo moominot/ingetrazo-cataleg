@@ -29,6 +29,30 @@
    ]
   },
   {
+   "id": "cte_stairs",
+   "version": "0.3.1",
+   "author": "moominot",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/moominot/ingetrazo-cte",
+   "download": "paquets/cte_stairs-0.3.1.zip",
+   "sha256": "1c9170d0f92bd0e730f7f209800a489ba7321a62b42d98c28a3bd09bdcd96e24",
+   "ingetrazo": "0.6.3.2",
+   "name": {
+    "ca": "CTE Escales i rampes",
+    "es": "CTE Escaleras y rampas",
+    "en": "CTE Stairs and ramps"
+   },
+   "summary": {
+    "ca": "Aixeca una escala des del dibuix en planta (recta, en L, en U, helicoïdal, amb replans o esglaons compensats) i rampes sobre les mateixes plantes, amb les comprovacions del DB SUA 1.",
+    "es": "Levanta una escalera desde su dibujo en planta (recta, en L, en U, helicoidal, con rellanos o peldaños compensados) y rampas sobre las mismas plantas, con las comprobaciones del DB SUA 1.",
+    "en": "Raise a stair from its plan drawing (straight, L, U, helical, with landings or balanced winders) and ramps over the same plans, with the DB SUA 1 checks."
+   },
+   "tags": [
+    "architecture",
+    "bim"
+   ]
+  },
+  {
    "id": "dc_tools",
    "version": "0.3.9",
    "author": "moominot",
@@ -52,6 +76,30 @@
    "tags": [
     "architecture",
     "productivity"
+   ]
+  },
+  {
+   "id": "livepath",
+   "version": "0.4.0",
+   "author": "moominot",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/moominot/ingetrazo-livepath",
+   "download": "paquets/livepath-0.4.0.zip",
+   "sha256": "bb69acbb0588b5b497eceb552c6ab09609d190402daab928e37f9a555e39bb27",
+   "ingetrazo": "0.6.3.2",
+   "name": {
+    "ca": "LivePath",
+    "es": "LivePath",
+    "en": "LivePath"
+   },
+   "summary": {
+    "ca": "Traça un recorregut amb un llapis i veus en directe un mur al llarg seu o còpies d'un objecte repartides pel traç, amb trams rectes i arcs.",
+    "es": "Traza un recorrido con un lápiz y ve en directo un muro a lo largo de él o copias de un objeto repartidas por el trazo, con tramos rectos y arcos.",
+    "en": "Trace a path with a pencil and see, as you go, a wall along it or copies of an object spread over it, with straight runs and arcs."
+   },
+   "tags": [
+    "drawing",
+    "architecture"
    ]
   },
   {
