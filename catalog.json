@@ -103,6 +103,30 @@
    ]
   },
   {
+   "id": "plant_studio",
+   "version": "0.3.0",
+   "author": "moominot",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/moominot/ingetrazo-plant-studio",
+   "download": "paquets/plant_studio-0.3.0.zip",
+   "sha256": "1d3c26b52572eed576ed54dc524594957df48e64884c4feb09250505bf347ece",
+   "ingetrazo": "0.6.3.2",
+   "name": {
+    "ca": "Plant Studio",
+    "es": "Plant Studio",
+    "en": "Plant Studio"
+   },
+   "summary": {
+    "ca": "Plantes de jardí lleugeres: mates, enfiladisses que cobreixen una paret dibuixada, cactus i arbres mediterranis, amb 34 predefinits, una galeria i un pressupost de triangles.",
+    "es": "Plantas de jardín ligeras: matas, trepadoras que cubren una pared dibujada, cactus y árboles mediterráneos, con 34 predefinidos, una galería y un presupuesto de triángulos.",
+    "en": "Light garden plants: shrubs, climbers that cover a drawn wall, cacti and Mediterranean trees, with 34 presets, a gallery and a triangle budget."
+   },
+   "tags": [
+    "architecture",
+    "rendering"
+   ]
+  },
+  {
    "id": "render_studio",
    "version": "0.30.0",
    "author": "moominot",
