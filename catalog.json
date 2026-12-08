@@ -128,12 +128,12 @@
   },
   {
    "id": "render_studio",
-   "version": "0.30.0",
+   "version": "0.30.2",
    "author": "moominot",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/moominot/ingetrazo-render-studio",
-   "download": "paquets/render_studio-0.30.0.zip",
-   "sha256": "6e19e2017f94218a7f4ec96019d243933b6ae7e53a2ed8c82d726a689bc12697",
+   "download": "paquets/render_studio-0.30.2.zip",
+   "sha256": "daaa05f209f2ff87f12ae305c12a67ca3a9e660d871ff54ec9e861dbcd7338e1",
    "ingetrazo": "0.6.2.1",
    "name": {
     "ca": "Render Studio",
