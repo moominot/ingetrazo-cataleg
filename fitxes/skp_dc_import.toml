@@ -1,5 +1,5 @@
 id = "skp_dc_import"
-version = "0.8.1"
+version = "0.9.0"
 author = "moominot"
 author_url = "https://github.com/moominot"
 
@@ -8,8 +8,8 @@ license = "GPL-3.0-or-later"
 repository = "https://github.com/moominot/ingetrazo-skp-dc-import"
 
 # The release asset, under the release's tag.
-download = "https://github.com/moominot/ingetrazo-skp-dc-import/releases/download/skp_dc_import-v0.8.1/skp_dc_import-0.8.1.zip"
-sha256 = "b05d254af75767c6f03f91f1687ccac86fa9cd3117745ff14769d514cd90d1f7"
+download = "https://github.com/moominot/ingetrazo-skp-dc-import/releases/download/skp_dc_import-v0.9.0/skp_dc_import-0.9.0.zip"
+sha256 = "0d0745365effaf19f82a84ab4ce66ad8b8f73a5ab5ff95345c3510da4ec901ed"
 
 ingetrazo = "0.6.2.1"
 
