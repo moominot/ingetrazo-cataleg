@@ -3,12 +3,12 @@
  "extensions": [
   {
    "id": "asset_manager",
-   "version": "0.8.0",
+   "version": "0.8.1",
    "author": "moominot",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/moominot/ingetrazo-skp-dc-import",
-   "download": "https://github.com/moominot/ingetrazo-skp-dc-import/releases/download/asset_manager-v0.8.0/asset_manager-0.8.0.zip",
-   "sha256": "cb7ac191e022a011d9510cfd382fe14f0897b96a1d67279fda5fc9dfe8c507e5",
+   "download": "https://github.com/moominot/ingetrazo-skp-dc-import/releases/download/asset_manager-v0.8.1/asset_manager-0.8.1.zip",
+   "sha256": "1d1340f4c6c0936259b3a7853dee7f8f50f3dd681bd39844755e5ba6447369bd",
    "ingetrazo": "0.6.2.1",
    "name": {
     "ca": "Biblioteca de Render Studio",
