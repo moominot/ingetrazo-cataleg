@@ -15,6 +15,7 @@ confies.
 | LivePath | https://github.com/moominot/ingetrazo-livepath |
 | CTE Escales i rampes | https://github.com/moominot/ingetrazo-cte |
 | Plant Studio | https://github.com/moominot/ingetrazo-plant-studio |
+| Render Studio 360 Tour | https://github.com/moominot/ingetrazo-render-studio-tour |
 
 ## Instal·lació
 
