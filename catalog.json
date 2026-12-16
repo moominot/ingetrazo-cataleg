@@ -181,12 +181,12 @@
   },
   {
    "id": "visita_virtual",
-   "version": "0.2.1",
+   "version": "0.3.0",
    "author": "moominot",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/moominot/ingetrazo-render-studio-tour",
-   "download": "paquets/render_studio_360_tour-0.2.1.zip",
-   "sha256": "f2299b879ebe404a4c135e9b5d5626c51364230ba47ecb2e648d143efc039af6",
+   "download": "paquets/render_studio_360_tour-0.3.0.zip",
+   "sha256": "9889c3543229a06c1fa2ca12d2c8f1d27aa031f5c6455fe73dbaa6e94f209195",
    "ingetrazo": "0.6.2.1",
    "name": {
     "ca": "Render Studio 360 Tour",
