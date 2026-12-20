@@ -10,12 +10,19 @@ confies.
 |---|---|
 | Render Studio | https://github.com/moominot/ingetrazo-render-studio |
 | Render Studio Library | https://github.com/moominot/ingetrazo-skp-dc-import |
+| Render Studio Library: mobles d'IKEA (no oficial) | https://github.com/moominot/ingetrazo-ikea |
+| Render Studio Library: objectes BIM (no oficial) | https://github.com/moominot/ingetrazo-bim-finder |
 | Components paramètrics des de .skp | https://github.com/moominot/ingetrazo-skp-dc-import |
 | Components dinàmics: opcions i fórmules | https://github.com/moominot/ingetrazo-skp-dc-import |
 | LivePath | https://github.com/moominot/ingetrazo-livepath |
 | CTE Escales i rampes | https://github.com/moominot/ingetrazo-cte |
 | Plant Studio | https://github.com/moominot/ingetrazo-plant-studio |
 | Render Studio 360 Tour | https://github.com/moominot/ingetrazo-render-studio-tour |
+
+Els mòduls d'**IKEA** i d'**objectes BIM** (BIMobject) són opcionals i només són
+en aquest catàleg. No són oficials ni tenen cap relació amb aquestes empreses, i
+no inclouen cap model: cada usuari els baixa sota les condicions d'ús de cada
+web. El primer cop surt un avís que cal acceptar.
 
 ## Instal·lació
 
@@ -33,7 +40,8 @@ oficial, ignora la d'un catàleg afegit, encara que sigui més nova.
 A 1 de desembre de 2026, Render Studio, Render Studio Library, Components
 dinàmics i Components paramètrics des de .skp ja són al catàleg oficial (per
 tenir-ne una versió avançada, cal la instal·lació a mà), i LivePath, CTE
-Escales i rampes i Plant Studio encara no (s'instal·len amb el gestor).
+Escales i rampes i Plant Studio encara no (s'instal·len amb el gestor). Els
+mòduls d'IKEA i d'objectes BIM també s'instal·len amb el gestor.
 
 ### A. Amb el gestor
 

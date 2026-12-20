@@ -1,0 +1,31 @@
+id = "ikea_models"
+version = "0.4.0"
+author = "moominot"
+author_url = "https://github.com/moominot"
+
+license = "GPL-3.0-or-later"
+
+repository = "https://github.com/moominot/ingetrazo-ikea"
+
+# The release asset, under the release's tag.
+download = "https://github.com/moominot/ingetrazo-ikea/releases/download/v0.4.0/ikea_models-0.4.0.zip"
+sha256 = "41cba13d62d186a6adbc1d1bef25ff58ab278ad4cadd056da9ee366554f0cfea"
+
+ingetrazo = "0.6.2.1"
+
+tags = ["productivity", "architecture"]
+
+[name]
+ca = "Biblioteca de Render Studio: mobles d'IKEA (no oficial)"
+es = "Render Studio Library: muebles de IKEA (no oficial)"
+en = "Render Studio Library: IKEA furniture (unofficial)"
+pt = "Render Studio Library: móveis da IKEA (não oficial)"
+
+[summary]
+ca = "Mòdul opcional, sense cap relació amb IKEA: cerca al seu catàleg i col·loca els models 3D a mida real, amb capa i classe BIM. No inclou cap model; cal acceptar l'avís inicial."
+es = "Módulo opcional, sin relación con IKEA: busca en su catálogo y coloca los modelos 3D a tamaño real, con capa y clase BIM. No incluye ningún modelo; hay que aceptar el aviso inicial."
+en = "Optional module, with no connection to IKEA: searches its catalog and places the 3D models at real size, with layer and BIM class. Holds no models; its first notice must be accepted."
+pt = "Módulo opcional, sem relação com a IKEA: pesquisa no catálogo e coloca os modelos 3D em tamanho real, com camada e classe BIM. Não inclui modelos; é preciso aceitar o aviso inicial."
+
+[description]
+en = "Unofficial and with no connection to IKEA. Searches IKEA's catalog by name or article number and places the 3D models in the drawing at real size, each on the layer of its category and with its IFC class, type and article number. Fabric or colour changes the piece in the list or the ones selected in the drawing. Holds no models: each user downloads them from IKEA, under its terms of use, which the first notice explains and which must be accepted. In Catalan and Spanish. The web services it uses are not a public API and may stop working."

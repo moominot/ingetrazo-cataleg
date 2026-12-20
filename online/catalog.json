@@ -3,12 +3,12 @@
  "extensions": [
   {
    "id": "asset_manager",
-   "version": "0.8.1",
+   "version": "0.9.0",
    "author": "moominot",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/moominot/ingetrazo-skp-dc-import",
-   "download": "https://github.com/moominot/ingetrazo-skp-dc-import/releases/download/asset_manager-v0.8.1/asset_manager-0.8.1.zip",
-   "sha256": "1d1340f4c6c0936259b3a7853dee7f8f50f3dd681bd39844755e5ba6447369bd",
+   "download": "https://github.com/moominot/ingetrazo-skp-dc-import/releases/download/asset_manager-v0.9.0/asset_manager-0.9.0.zip",
+   "sha256": "383df6b34c2ba49eb3d53fbf71ca0ba0a61cc27e4a846cf5784c5ff44ef73beb",
    "ingetrazo": "0.6.2.1",
    "name": {
     "ca": "Biblioteca de Render Studio",
@@ -17,15 +17,41 @@
     "pt": "Render Studio Library"
    },
    "summary": {
-    "ca": "Components i materials del dibuix, el teu catàleg de models, materials i fons 360°, recursos gratuïts de Poly Haven i ambientCG, i proxies.",
-    "es": "Un buen compañero de Render Studio: modelos, materiales y fondos 360° del dibujo, de tu catálogo (con categorías) y de Poly Haven y ambientCG, gratis; guardar, exportar y proxies.",
-    "en": "A good companion of Render Studio: models, materials and 360° backgrounds from the drawing, your catalog (with categories) and the free Poly Haven and ambientCG; save, export and proxies.",
-    "pt": "Um bom companheiro do Render Studio: modelos, materiais e fundos 360° do desenho, do seu catálogo (com categorias) e do Poly Haven e ambientCG, grátis; salvar, exportar e proxies."
+    "ca": "Components, materials i llums del dibuix, el teu catàleg de models, materials, fons 360° i llums, recursos gratuïts de Poly Haven i ambientCG, i proxies.",
+    "es": "Un buen compañero de Render Studio: modelos, materiales, fondos 360° y luces del dibujo, de tu catálogo (con categorías) y de Poly Haven y ambientCG, gratis; guardar, exportar y proxies.",
+    "en": "A good companion of Render Studio: models, materials, 360° backgrounds and lights from the drawing, your catalog (with categories) and the free Poly Haven and ambientCG; save, export and proxies.",
+    "pt": "Um bom companheiro do Render Studio: modelos, materiais, fundos 360° e luzes do desenho, do seu catálogo (com categorias) e do Poly Haven e ambientCG, grátis; salvar, exportar e proxies."
    },
    "tags": [
     "productivity",
     "architecture",
     "rendering"
+   ]
+  },
+  {
+   "id": "bim_finder",
+   "version": "0.2.0",
+   "author": "moominot",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/moominot/ingetrazo-bim-finder",
+   "download": "https://github.com/moominot/ingetrazo-bim-finder/releases/download/v0.2.0/bim_finder-0.2.0.zip",
+   "sha256": "88be311b96ee8ebf499ab58bbe370353548aea78f6fe08f35a54b4892e55d796",
+   "ingetrazo": "0.6.2.1",
+   "name": {
+    "ca": "Biblioteca de Render Studio: objectes BIM",
+    "es": "Render Studio Library: objetos BIM",
+    "en": "Render Studio Library: BIM objects",
+    "pt": "Render Studio Library: objetos BIM"
+   },
+   "summary": {
+    "ca": "Mòdul opcional no oficial: cerca objectes de fabricants a BIMobject amb la teva clau, o insereix els que hi baixis, amb capa i classe BIM. No inclou cap objecte; cal acceptar l'avís inicial.",
+    "es": "Módulo opcional no oficial: busca objetos de fabricantes en BIMobject con tu clave, o inserta los que descargues, con capa y clase BIM. No incluye ningún objeto; hay que aceptar el aviso inicial.",
+    "en": "Optional unofficial module: searches manufacturers' objects at BIMobject with your key, or inserts the ones you download, with layer and BIM class. Holds no objects; its first notice must be accepted.",
+    "pt": "Módulo opcional não oficial: pesquisa objetos de fabricantes no BIMobject com a sua chave, ou insere os que baixar, com camada e classe BIM. Não inclui objetos; é preciso aceitar o aviso inicial."
+   },
+   "tags": [
+    "productivity",
+    "architecture"
    ]
   },
   {
@@ -76,6 +102,32 @@
    "tags": [
     "architecture",
     "productivity"
+   ]
+  },
+  {
+   "id": "ikea_models",
+   "version": "0.4.0",
+   "author": "moominot",
+   "license": "GPL-3.0-or-later",
+   "repository": "https://github.com/moominot/ingetrazo-ikea",
+   "download": "https://github.com/moominot/ingetrazo-ikea/releases/download/v0.4.0/ikea_models-0.4.0.zip",
+   "sha256": "41cba13d62d186a6adbc1d1bef25ff58ab278ad4cadd056da9ee366554f0cfea",
+   "ingetrazo": "0.6.2.1",
+   "name": {
+    "ca": "Biblioteca de Render Studio: mobles d'IKEA (no oficial)",
+    "es": "Render Studio Library: muebles de IKEA (no oficial)",
+    "en": "Render Studio Library: IKEA furniture (unofficial)",
+    "pt": "Render Studio Library: móveis da IKEA (não oficial)"
+   },
+   "summary": {
+    "ca": "Mòdul opcional, sense cap relació amb IKEA: cerca al seu catàleg i col·loca els models 3D a mida real, amb capa i classe BIM. No inclou cap model; cal acceptar l'avís inicial.",
+    "es": "Módulo opcional, sin relación con IKEA: busca en su catálogo y coloca los modelos 3D a tamaño real, con capa y clase BIM. No incluye ningún modelo; hay que aceptar el aviso inicial.",
+    "en": "Optional module, with no connection to IKEA: searches its catalog and places the 3D models at real size, with layer and BIM class. Holds no models; its first notice must be accepted.",
+    "pt": "Módulo opcional, sem relação com a IKEA: pesquisa no catálogo e coloca os modelos 3D em tamanho real, com camada e classe BIM. Não inclui modelos; é preciso aceitar o aviso inicial."
+   },
+   "tags": [
+    "productivity",
+    "architecture"
    ]
   },
   {
