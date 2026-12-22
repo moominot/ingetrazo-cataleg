@@ -1,5 +1,5 @@
 id = "bim_finder"
-version = "0.2.0"
+version = "0.3.0"
 author = "moominot"
 author_url = "https://github.com/moominot"
 
@@ -8,8 +8,8 @@ license = "GPL-3.0-or-later"
 repository = "https://github.com/moominot/ingetrazo-bim-finder"
 
 # The release asset, under the release's tag.
-download = "https://github.com/moominot/ingetrazo-bim-finder/releases/download/v0.2.0/bim_finder-0.2.0.zip"
-sha256 = "88be311b96ee8ebf499ab58bbe370353548aea78f6fe08f35a54b4892e55d796"
+download = "https://github.com/moominot/ingetrazo-bim-finder/releases/download/v0.3.0/bim_finder-0.3.0.zip"
+sha256 = "55d1008252768ccbc3ef5ac2d459a1d2b42dc9c6b6acf9c04d8dfc1a4b5db3d7"
 
 ingetrazo = "0.6.2.1"
 
@@ -28,4 +28,4 @@ en = "Optional unofficial module: searches manufacturers' objects at BIMobject w
 pt = "Módulo opcional não oficial: pesquisa objetos de fabricantes no BIMobject com a sua chave, ou insere os que baixar, com camada e classe BIM. Não inclui objetos; é preciso aceitar o aviso inicial."
 
 [description]
-en = "Unofficial and with no connection to BIMobject. With your own developer key it searches BIMobject's catalog in the tray and places the objects as components, each on the layer of its category and with its IFC class. Without a key, Web opens the search at bimobject.com and File… inserts what you download: SketchUp, GLB, COLLADA, OBJ, STL, DXF and DWG, also inside a .zip. Holds no objects: each user downloads them under BIMobject's terms, which the first notice explains and which must be accepted. In Catalan and Spanish. Tried only with a simulated BIMobject, not yet with a real key."
+en = "Unofficial and with no connection to BIMobject. With your own developer key it searches BIMobject's catalog in the tray and places the objects as components, each on the layer of its category and with its IFC class. Without a key, Web opens the search at bimobject.com and File… inserts what you download: SketchUp, GLB, COLLADA, OBJ, STL, DXF and DWG, also inside a .zip. Holds no objects: each user downloads them under BIMobject's terms, which the first notice explains and which must be accepted. With Render Studio Library 0.10.0 or later it is one of the sources of its Models page; otherwise it has a tab of its own. In Catalan and Spanish. Tried only with a simulated BIMobject, not yet with a real key."

@@ -37,10 +37,11 @@ catàleg oficial:
 El motiu és una limitació del gestor: si una extensió ja surt al catàleg
 oficial, ignora la d'un catàleg afegit, encara que sigui més nova.
 
-A 1 de desembre de 2026, Render Studio, Render Studio Library, Components
-dinàmics i Components paramètrics des de .skp ja són al catàleg oficial (per
-tenir-ne una versió avançada, cal la instal·lació a mà), i LivePath, CTE
-Escales i rampes i Plant Studio encara no (s'instal·len amb el gestor). Els
+A 22 de desembre de 2026, Render Studio, Render Studio Library, Render Studio
+360 Tour, Components dinàmics i Components paramètrics des de .skp ja són al
+catàleg oficial (per tenir-ne una versió avançada, cal la instal·lació a mà), i
+LivePath, CTE Escales i rampes i Plant Studio encara no (s'instal·len amb el
+gestor). Els
 mòduls d'IKEA i d'objectes BIM també s'instal·len amb el gestor.
 
 ### A. Amb el gestor

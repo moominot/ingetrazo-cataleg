@@ -30,12 +30,12 @@
   },
   {
    "id": "bim_finder",
-   "version": "0.2.0",
+   "version": "0.3.0",
    "author": "moominot",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/moominot/ingetrazo-bim-finder",
-   "download": "https://github.com/moominot/ingetrazo-bim-finder/releases/download/v0.2.0/bim_finder-0.2.0.zip",
-   "sha256": "88be311b96ee8ebf499ab58bbe370353548aea78f6fe08f35a54b4892e55d796",
+   "download": "https://github.com/moominot/ingetrazo-bim-finder/releases/download/v0.3.0/bim_finder-0.3.0.zip",
+   "sha256": "55d1008252768ccbc3ef5ac2d459a1d2b42dc9c6b6acf9c04d8dfc1a4b5db3d7",
    "ingetrazo": "0.6.2.1",
    "name": {
     "ca": "Biblioteca de Render Studio: objectes BIM",
@@ -106,12 +106,12 @@
   },
   {
    "id": "ikea_models",
-   "version": "0.4.0",
+   "version": "0.5.0",
    "author": "moominot",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/moominot/ingetrazo-ikea",
-   "download": "https://github.com/moominot/ingetrazo-ikea/releases/download/v0.4.0/ikea_models-0.4.0.zip",
-   "sha256": "41cba13d62d186a6adbc1d1bef25ff58ab278ad4cadd056da9ee366554f0cfea",
+   "download": "https://github.com/moominot/ingetrazo-ikea/releases/download/v0.5.0/ikea_models-0.5.0.zip",
+   "sha256": "001dc202478a1c1de06f8ebd6da6a66c63b59447ab017ee0948f05eb69c243f0",
    "ingetrazo": "0.6.2.1",
    "name": {
     "ca": "Biblioteca de Render Studio: mobles d'IKEA (no oficial)",
@@ -132,12 +132,12 @@
   },
   {
    "id": "livepath",
-   "version": "0.4.0",
+   "version": "0.6.0",
    "author": "moominot",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/moominot/ingetrazo-livepath",
-   "download": "https://raw.githubusercontent.com/moominot/ingetrazo-cataleg/main/paquets/livepath-0.4.0.zip",
-   "sha256": "bb69acbb0588b5b497eceb552c6ab09609d190402daab928e37f9a555e39bb27",
+   "download": "https://github.com/moominot/ingetrazo-livepath/releases/download/v0.6.0/livepath-0.6.0.zip",
+   "sha256": "22f0c28aca87d2675ceb52b141c436f7fb9e2683615ec6117f515668bf3d3ad4",
    "ingetrazo": "0.6.3.2",
    "name": {
     "ca": "LivePath",
@@ -145,9 +145,9 @@
     "en": "LivePath"
    },
    "summary": {
-    "ca": "Traça un recorregut amb un llapis i veus en directe un mur al llarg seu o còpies d'un objecte repartides pel traç, amb trams rectes i arcs.",
-    "es": "Traza un recorrido con un lápiz y ve en directo un muro a lo largo de él o copias de un objeto repartidas por el trazo, con tramos rectos y arcos.",
-    "en": "Trace a path with a pencil and see, as you go, a wall along it or copies of an object spread over it, with straight runs and arcs."
+    "ca": "Traça un recorregut amb un llapis i veus en directe un mur al llarg seu o còpies d'un objecte repartides pel traç, amb trams rectes i arcs. La longitud de cada tram es pot escriure.",
+    "es": "Traza un recorrido con un lápiz y ve en directo un muro a lo largo de él o copias de un objeto repartidas por el trazo, con tramos rectos y arcos. La longitud de cada tramo se puede escribir.",
+    "en": "Trace a path with a pencil and see, as you go, a wall along it or copies of an object spread over it, with straight runs and arcs. The length of each run can be typed."
    },
    "tags": [
     "drawing",
