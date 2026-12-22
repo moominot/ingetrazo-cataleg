@@ -1,5 +1,7 @@
 # Catàleg d'extensions d'IngeTrazo (moominot)
 
+**Web de les extensions:** <https://moominot.github.io/extensions-ingetrazo/>
+
 **Aquí hi trobaràs les noves extensions i versions abans que es publiquin al
 gestor d'extensions d'IngeTrazo.** El catàleg oficial les ha de revisar, i això
 pot trigar uns dies. Aquí hi són sense aquesta revisió: són codi Python amb el
