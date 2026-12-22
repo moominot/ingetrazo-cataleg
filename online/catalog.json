@@ -3,12 +3,12 @@
  "extensions": [
   {
    "id": "asset_manager",
-   "version": "0.9.0",
+   "version": "0.10.0",
    "author": "moominot",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/moominot/ingetrazo-skp-dc-import",
-   "download": "https://github.com/moominot/ingetrazo-skp-dc-import/releases/download/asset_manager-v0.9.0/asset_manager-0.9.0.zip",
-   "sha256": "383df6b34c2ba49eb3d53fbf71ca0ba0a61cc27e4a846cf5784c5ff44ef73beb",
+   "download": "https://github.com/moominot/ingetrazo-skp-dc-import/releases/download/asset_manager-v0.10.0/asset_manager-0.10.0.zip",
+   "sha256": "8ff44e3ff4beb20768236d0f3d6fb19fa07ff5004dadcd97a06f0a483d1f6c05",
    "ingetrazo": "0.6.2.1",
    "name": {
     "ca": "Biblioteca de Render Studio",
@@ -180,12 +180,12 @@
   },
   {
    "id": "render_studio",
-   "version": "0.37.0",
+   "version": "0.38.0",
    "author": "moominot",
    "license": "GPL-3.0-or-later",
    "repository": "https://github.com/moominot/ingetrazo-render-studio",
-   "download": "https://github.com/moominot/ingetrazo-render-studio/releases/download/v0.37.0/render_studio-0.37.0.zip",
-   "sha256": "a238eca2c57a254a2a06eb9bfcb8fb970185c90577a5b187bf303081c21c11ad",
+   "download": "https://github.com/moominot/ingetrazo-render-studio/releases/download/v0.38.0/render_studio-0.38.0.zip",
+   "sha256": "6928e1cc1c4ea8c1c3b960df7fd2d4b6adaf13027673882adfcacef809a7ee92",
    "ingetrazo": "0.6.2.1",
    "name": {
     "ca": "Render Studio",
