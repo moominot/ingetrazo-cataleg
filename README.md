@@ -14,8 +14,6 @@ confies.
 | Render Studio Library | https://github.com/moominot/ingetrazo-skp-dc-import |
 | Render Studio Library: mobles d'IKEA (no oficial) | https://github.com/moominot/ingetrazo-ikea |
 | Render Studio Library: objectes BIM (no oficial) | https://github.com/moominot/ingetrazo-bim-finder |
-| Components paramètrics des de .skp | https://github.com/moominot/ingetrazo-skp-dc-import |
-| Components dinàmics: opcions i fórmules | https://github.com/moominot/ingetrazo-skp-dc-import |
 | LivePath | https://github.com/moominot/ingetrazo-livepath |
 | CTE Escales i rampes | https://github.com/moominot/ingetrazo-cte |
 | Plant Studio | https://github.com/moominot/ingetrazo-plant-studio |
@@ -25,6 +23,13 @@ Els mòduls d'**IKEA** i d'**objectes BIM** (BIMobject) són opcionals i només 
 en aquest catàleg. No són oficials ni tenen cap relació amb aquestes empreses, i
 no inclouen cap model: cada usuari els baixa sota les condicions d'ús de cada
 web. El primer cop surt un avís que cal acceptar.
+
+**Retirades:** «Components dinàmics: opcions i fórmules» i «Components
+paramètrics des de .skp» ja no són en aquest catàleg, perquè IngeTrazo 0.6.6 ja
+ho fa sense cap extensió. Si tens una versió anterior, en trobaràs els ZIP a les
+publicacions: [dc_tools 0.3.9](https://github.com/moominot/ingetrazo-skp-dc-import/releases/tag/dc_tools-v0.3.9)
+i [skp_dc_import 0.9.0](https://github.com/moominot/ingetrazo-skp-dc-import/releases/tag/skp_dc_import-v0.9.0)
+(s'instal·len [a mà](#b-a-mà), amb el ZIP de la publicació).
 
 ## Instal·lació
 
@@ -39,11 +44,10 @@ catàleg oficial:
 El motiu és una limitació del gestor: si una extensió ja surt al catàleg
 oficial, ignora la d'un catàleg afegit, encara que sigui més nova.
 
-A 22 de desembre de 2026, Render Studio, Render Studio Library, Render Studio
-360 Tour, Components dinàmics i Components paramètrics des de .skp ja són al
-catàleg oficial (per tenir-ne una versió avançada, cal la instal·lació a mà), i
-LivePath, CTE Escales i rampes i Plant Studio encara no (s'instal·len amb el
-gestor). Els
+A 22 de desembre de 2026, Render Studio, Render Studio Library i Render Studio
+360 Tour ja són al catàleg oficial (per tenir-ne una versió avançada, cal la
+instal·lació a mà), i LivePath, CTE Escales i rampes i Plant Studio encara no
+(s'instal·len amb el gestor). Els
 mòduls d'IKEA i d'objectes BIM també s'instal·len amb el gestor.
 
 ### A. Amb el gestor
