@@ -6,8 +6,8 @@
    "version": "0.10.0",
    "author": "moominot",
    "license": "GPL-3.0-or-later",
-   "repository": "https://github.com/moominot/ingetrazo-skp-dc-import",
-   "download": "https://github.com/moominot/ingetrazo-skp-dc-import/releases/download/asset_manager-v0.10.0/asset_manager-0.10.0.zip",
+   "repository": "https://github.com/moominot/ingetrazo-asset-library",
+   "download": "https://github.com/moominot/ingetrazo-asset-library/releases/download/v0.10.0/asset_manager-0.10.0.zip",
    "sha256": "8ff44e3ff4beb20768236d0f3d6fb19fa07ff5004dadcd97a06f0a483d1f6c05",
    "ingetrazo": "0.6.2.1",
    "name": {

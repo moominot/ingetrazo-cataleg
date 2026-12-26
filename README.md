@@ -11,7 +11,7 @@ confies.
 | Extensió | Codi |
 |---|---|
 | Render Studio | https://github.com/moominot/ingetrazo-render-studio |
-| Render Studio Library | https://github.com/moominot/ingetrazo-skp-dc-import |
+| Render Studio Library | https://github.com/moominot/ingetrazo-asset-library |
 | Render Studio Library: mobles d'IKEA (no oficial) | https://github.com/moominot/ingetrazo-ikea |
 | Render Studio Library: objectes BIM (no oficial) | https://github.com/moominot/ingetrazo-bim-finder |
 | LivePath | https://github.com/moominot/ingetrazo-livepath |
